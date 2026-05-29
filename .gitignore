@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+# Environment files
+.env
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# JetBrains IDEs
+.idea/
+
+# Output directory
+output/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ORS generated files
+lib/ors/ors-java/graphs/*
+lib/ors/ors-java/files/*
+lib/ors/ors-java/elevation_cache/*
+lib/ors/ors-java/logs/*
+lib/ors/docker-compose.yaml
+lib/ors/ors-java/hs_err_pid16100.log
+lib/ors/ors-java/ors.jar
+
+evaluation/
+
+input/establishments/*
+input/sysmo/*
