@@ -117,6 +117,7 @@ The delivery simulation outputs are saved in the `output` folder.
 
 
 ## Installation
+Open your Git Bash and clone the repository:
 
 ### 1. Clone the repository
 
