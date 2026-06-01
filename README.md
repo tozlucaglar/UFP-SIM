@@ -121,8 +121,8 @@ The delivery simulation outputs are saved in the `output` folder.
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone https://github.com/tozlucaglar/UFP-SIM.git
+cd UFP-SIM.git
 ```
 
 ### 2. Create a Python environment
