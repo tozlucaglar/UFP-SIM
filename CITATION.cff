@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "UFP-SIM: Urban Freight Platform Simulator"
+authors:
+  - family-names: Tozluoğlu
+    given-names: Çağlar
+repository-code: "https://github.com/tozlucaglar/UFP-SIM"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Modelling Last-Mile Parcel Deliveries: An Open and Reproducible Framework"
+  authors:
+    - family-names: Tozluoğlu
+      given-names: Çağlar
+    - family-names: Cardenas
+      given-names: Ivan Dario
+    - family-names: Sánchez-Díaz
+      given-names: Iván
+    - family-names: Strömberg
+      given-names: Ann-Brith
